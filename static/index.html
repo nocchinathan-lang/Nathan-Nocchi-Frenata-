@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Spazio di frenata</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Quanto spazio serve per frenare?</h1>
+<p>Scrivi i dati dell'auto: il modello stima lo spazio di frenata.</p>
+<form id="modulo">
+<label for="velocita_kmh">Velocità (km/h)</label>
+<input type="number" id="velocita_kmh" step="any" required>
+<label for="peso_kg">Peso con il carico (kg)</label>
+<input type="number" id="peso_kg" step="any" required>
+<label for="eta_pneumatici_anni">Età dei pneumatici (anni)</label>
+<input type="number" id="eta_pneumatici_anni" step="any" required>
+<button type="submit">Stima lo spazio</button>
+</form>
+<p id="risultato"></p>
+<script src="/static/script.js"></script>
+</body>
+</html>
